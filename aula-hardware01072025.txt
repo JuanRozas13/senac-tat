@@ -1,0 +1,72 @@
+📝 Abertura de Ordem de Serviço (OS) - Hardware
+
+📅 Passo 1: Abertura da OS
+
+1️⃣ Data/HoraRegistrar a data e o horário da abertura da OS.
+
+2️⃣ DadosColetar e registrar os dados do cliente (nome, telefone, email, endereço, CPF/CNPJ).
+
+3️⃣ Informações do Equipamento 🖥️Anotar todas as informações relevantes do equipamento: marca, modelo, número de série e defeitos apresentados quando chegou.
+
+4️⃣ Conversa sobre o Problema 💬Conversar com o cliente para entender o problema da máquina.➡️ Fazer boas perguntas para identificar o problema de forma mais rápida e precisa.
+
+🛠️ Passo 2: Análise e Execução do Serviço
+
+1️⃣ Checklist de Possíveis Problemas ✅Listar os problemas mais comuns e simples no topo:
+
+Cabos soltos
+
+Poeira/limpeza
+
+Memória RAM
+
+HD/SSD
+
+Fonte de alimentação
+
+Placa-mãe
+
+Placa de vídeo
+
+Conectores USB
+
+2️⃣ TE - Tentativa e Erro 🔄Aplicar o método de tentativa e erro para diagnosticar o defeito.
+
+3️⃣ Passar Orçamento 💰Informar o cliente sobre o custo:
+
+💵 Mão de obra
+
+🔧 Peças
+
+4️⃣ Trabalho de Manutenção 🧹Realizar o trabalho: limpeza do PC, troca de peças, aplicação de pasta térmica etc.
+
+5️⃣ Documentação 📄Emitir:
+
+🧾 Nota Fiscal de Serviço (NFe)
+
+🛡️ Documento de Garantia do Serviço
+
+6️⃣ Contato com o Cliente 📱Manter o cliente informado sobre o andamento do serviço e aprovação do orçamento.
+
+
+
+📝 Observações Importantes:
+
+🔄 TE (Tentativa e Erro): Diagnóstico prático identificando a origem do problema.
+
+🚗 Taxa de Visita: Em caso de deslocamento até o cliente.
+
+🔁 RMA (Garantia): Verificar se a peça está dentro do prazo de garantia para possível substituição.
+
+⏳ FIFO (First In, First Out): Priorizar o atendimento de acordo com a ordem de chegada.
+
+⚠️ Orçamento não aprovado: Não entregar todas as informações técnicas ou diagnóstico completo se o cliente não aprovar o orçamento.
+
+📌 Resumo Visual:
+
+📅 Data/Hora  ➡️  📝 Dados do Cliente  ➡️  🖥️ Informações do Equipamento  ➡️  💬 Conversa
+
+🛠️ Checklist  ➡️ 🔄 Tentativa e Erro  ➡️ 💰 Orçamento  ➡️ 🧹 Trabalho  ➡️ 📄 Documentos  ➡️ 📱 Contato
+
+👍 Dica Extra: Mantenha um padrão de atendimento e documentação para passar mais profissionalismo e confiança ao cliente.
+

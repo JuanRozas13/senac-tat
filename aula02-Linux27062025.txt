@@ -1,0 +1,118 @@
+📂ls
+
+Lista arquivos e diretórios.
+
+📂ls -lh
+
+Lista com mais detalhes, mostrando:
+
+-l: formato longo (permissões, dono, data, tamanho, etc.)
+
+-h: tamanhos legíveis (ex: 1.2K, 3.5M)
+
+📂ls -lha
+
+Lista todos os arquivos, inclusive os ocultos (. e ..), com detalhes e tamanhos legíveis.
+
+Que faz cada opção:
+
+-l: formato longo (detalhado)
+
+-h: tamanhos legíveis (K, M, G...)
+
+-a: mostra arquivos ocultos (os que começam com .)
+
+ls 📂	Lista arquivos e diretórios do diretório atual
+
+2	ls history.txt 📄	Verifica se o arquivo history.txt existe e exibe seu nome
+
+3	ls -lh 📋	Lista com detalhes e tamanhos legíveis
+
+4	ls -lha 🔍	Lista tudo (inclusive ocultos), com detalhes e tamanhos legíveis
+
+5	pwd 📍	Mostra o caminho completo do diretório atual
+
+6	cd 🏠	Vai para o diretório home do usuário
+
+7	cd / 🌐	Vai para o diretório raiz do sistema (/)
+
+8	cd / pwd ❌	Tenta executar dois comandos na mesma linha (erro de sintaxe comum)
+
+9	cd - ↩️	Volta para o último diretório acessado
+
+10	cd ~ 🏠	Vai para o diretório home do usuário
+
+11	cd /tmp/ 🧊	Entra na pasta temporária do sistema (/tmp)
+
+12	cd /etc/ ⚙️	Acessa a pasta de configurações do sistema
+
+13	cd /var/ 📁	Acessa diretório com dados variáveis do sistema
+
+14	cd /var/log/apt 📜	Acessa logs de instalação de pacotes APT
+
+15	mkdir senac 🆕	Cria um diretório chamado senac
+
+16	mkdir SENAC 🆕	Cria um diretório chamado SENAC (diferente de senac por ser case-sensitive)
+
+17	cd /SENAC 📂	Tenta entrar em /SENAC (funciona se existir)
+
+18	cd SENAC/ 📁	Entra no diretório SENAC localizado no diretório atual
+
+19	mkdir -v TAT BRA PEN SMP SAN TIT 🗂️	Cria múltiplas pastas e mostra mensagens de criação
+
+20	LS ℹ️	Mesma função de ls (em alguns sistemas, diferencia maiúsculas)
+
+21	mkdir -v BEN/SEC 📁	Cria a pasta BEN e tenta criar SEC dentro dela
+
+22	mkdir -pv BEN/SEC 🧱	Cria diretórios pais e filhos com mensagens
+
+23	cd BEN/SEC 🔽	Entra no diretório SEC dentro de BEN
+
+24	touch tatuape.txt ✏️	Cria um arquivo vazio chamado tatuape.txt
+
+25	touch santana.txt penha.txt 📝	Cria dois arquivos vazios
+
+26	cp -v tatuape.txt TAT/ 📄➡️📁	Copia tatuape.txt para o diretório TAT/
+
+27	mv -v santana.txt SAN/ 📄➡️📁	Move santana.txt para a pasta SAN/
+
+28	mv -v tatuape.txt tito.txt ✏️🔄	Renomeia tatuape.txt para tito.txt
+
+29	mv -v tito.txt TIT/ 📄➡️📁	Move tito.txt para o diretório TIT/
+
+30	mv -v penha.txt BRA/bra.txt 📂✏️	Move e renomeia penha.txt para BRA/bra.txt
+
+31	mv -v BRA/bra.txt../ ⚠️	Tenta mover o arquivo, mas há erro de sintaxe
+
+32	mv -v BRA/bra.txt /SENAc ❓	Tenta mover para /SENAc (pode não existir)
+
+33	mv -v BRA/bra.txt /SENAC ✅	Move bra.txt para o diretório /SENAC
+
+34	touch vavatour.txt 🆕✏️	Cria o arquivo vazio vavatour.txt
+
+35	rm vavatour.txt 🗑️	Remove o arquivo vavatour.txt
+
+36	rm -v TAT 🗑️📁	Remove o diretório ou arquivo TAT, mostrando ação
+
+37	ben ❌	Comando inválido ou digitado errado
+
+38	BEN ❌	Idem acima
+
+39	cd BEN 📂	Entra na pasta BEN
+
+40	cd.. ⚠️	Erro comum; o correto é cd ..
+
+41	cd .. ⬆️	Volta um nível na estrutura de diretórios
+
+42	cd TAT 📁	Entra na pasta TAT
+
+43	mv -v tatuape.txt ../ ⬆️📄	Move tatuape.txt para o diretório anterior
+
+44	mv -v tatuape.txt TAT 📄➡️📁	Move o arquivo tatuape.txt para a pasta TAT
+
+45	sudo apt install tree 🌳🔧	Instala o utilitário tree com permissões elevadas
+
+46	ls -lh BEN/SEC/ 📋📁	Lista detalhada da pasta BEN/SEC com tamanhos legíveis
+
+
+
